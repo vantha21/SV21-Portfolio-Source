@@ -1,0 +1,105 @@
+/* SV21 premium dark visual system */
+#main-content {
+  --paper:#09090f; --ink:#f5f3ff; --muted:#aaa3b8; --line:#292536;
+  --accent:#a78bfa; --accent-soft:#c4b5fd;
+  background:var(--paper); color:var(--ink); min-height:100vh;
+}
+body:has(#main-content) { background:#09090f; }
+#main-content .site-header { background:rgba(9,9,15,.9); border-color:#292536; color:#f5f3ff; box-shadow:0 8px 35px #0002; backdrop-filter:blur(18px); }
+#main-content .wordmark { color:#fff; letter-spacing:1.3px; }
+#main-content .wordmark span, #main-content .eyebrow span,
+#main-content .section-label span:first-child, #main-content .fact-index,
+#main-content .project-number, #main-content .skill-index { color:var(--accent-soft); }
+#main-content .site-nav { color:#c3bbd1; }
+#main-content .site-nav a:hover, #main-content .social-links a:hover { color:var(--accent-soft); }
+#main-content .availability { color:#e0d9ed; }
+#main-content .availability span { background:#9bdbb7; box-shadow:0 0 0 4px #9bdbb71c; }
+#main-content .theme-toggle, #main-content .menu-toggle { color:#ded6ed; border-color:#403852; }
+#main-content .theme-toggle:hover, #main-content .menu-toggle:hover { background:var(--accent); color:#100d18; }
+#main-content .eyebrow { color:#aaa4b9; }
+#main-content .hero h1 { text-shadow:0 15px 60px #a78bfa12; }
+#main-content .hero h1 span { -webkit-text-stroke-color:#d6c9ff; }
+#main-content .hero h1 i { color:var(--accent); }
+#main-content .hero-bottom p, #main-content .about-details p,
+#main-content .about-details blockquote { color:#b8b1c5; }
+#main-content .round-link { border-color:#514667; color:var(--accent-soft); }
+#main-content .round-link:hover { background:var(--accent); color:#100d18; border-color:var(--accent); }
+#main-content .identity-panel { background:#15121f; border:1px solid #342b49; box-shadow:0 24px 80px #0007; }
+#main-content .identity-panel:before { background:radial-gradient(circle at 50% 48%,#533c7c55,transparent 43%),linear-gradient(145deg,#1d172b,#100f18 70%); }
+#main-content .identity-top, #main-content .identity-bottom, #main-content .art-coordinate,
+#main-content .art-index { color:#aaa0bf; }
+#main-content .identity-ring { border-color:#b49aff35; }
+#main-content .identity-orbit, #main-content .team-avatar { background:linear-gradient(145deg,#b49aff,#7046bd 72%); color:white; box-shadow:0 20px 70px #9b72ef30; }
+#main-content .identity-mark { color:white; }
+#main-content .identity-mark span, #main-content .about-copy h2 span,
+#main-content .capabilities h2 span, #main-content .experience h2 span,
+#main-content .spotlight-copy h2 span, #main-content .immersion-copy h2 span,
+#main-content .stack-heading h2 span, #main-content .chronology-heading h2 span,
+#main-content .faq-layout h2 span, #main-content .contact-content h2 span { color:var(--accent-soft); }
+#main-content .quick-facts, #main-content .ticker, #main-content .project-list,
+#main-content .project-row, #main-content .skill-list, #main-content .skill-row,
+#main-content .experience article, #main-content .education-row,
+#main-content .achievement-row, #main-content .faq-item { border-color:var(--line); }
+#main-content .fact-label, #main-content .project-meta, #main-content .project-info p,
+#main-content .skill-row p, #main-content .experience article p,
+#main-content .education-row > span, #main-content .education-row p,
+#main-content .achievement-date, #main-content .achievement-row p,
+#main-content .faq-layout > div:first-child p, #main-content .faq-item > p { color:var(--muted); }
+#main-content .quick-facts strong, #main-content .project-info h3,
+#main-content .skill-row h3, #main-content .experience article h3,
+#main-content .education-row h3, #main-content .achievement-row h3,
+#main-content .faq-item button { color:#f1ecfb; }
+#main-content .fact-link, #main-content .underlined-link { color:var(--accent-soft); }
+#main-content .about-details blockquote { border-color:var(--accent); }
+#main-content .spotlight, #main-content .immersion-section,
+#main-content .team-card { background:#171222; color:#f5f3ff; }
+#main-content .spotlight-copy .eyebrow, #main-content .stack-note > span { color:#b8aecb; }
+#main-content .spotlight-description, #main-content .team-card p,
+#main-content .team-card blockquote { color:#c1b9d0; }
+#main-content .light-link { color:#f2edff; border-color:#66567f; }
+#main-content .spotlight-visual { background:#211a31; }
+#main-content .spotlight-visual:after { background:linear-gradient(transparent,#09070fc9); }
+#main-content .project-row:hover { background:#171222; }
+#main-content .project-image { background:#171222; }
+#main-content .project-arrow { color:#9589aa; }
+#main-content .project-row:hover .project-arrow { color:var(--accent-soft); }
+#main-content .manifesto, #main-content .chronology-section { background:#15111e; color:#f5f3ff; border-color:#2c243b; }
+#main-content .manifesto-inner > p { color:#f4efff; }
+#main-content .manifesto-inner > p span, #main-content .stack-note i,
+#main-content .personal-notes span, #main-content .principle > span,
+#main-content .achievement-index, #main-content .chapter > span:first-child,
+#main-content .faq-item button > span { color:var(--accent-soft); }
+#main-content .capabilities-heading > p, #main-content .stack-heading > p { color:#b1aabe; }
+#main-content .skill-tools, #main-content .personal-notes { color:#b9afca; }
+#main-content .now-label { color:#9cdbb7; border-color:#416d58; }
+#main-content .principle, #main-content .chapter { border-color:#3b304e; }
+#main-content .principle p, #main-content .chapter p { color:#d0c8dc; }
+#main-content .tech-node { background:#171222; border-color:#514267; color:#e8e0f5; }
+#main-content .orbit-core { background:linear-gradient(145deg,#b49aff,#7046bd); color:white; box-shadow:0 0 55px #9d79e544; }
+#main-content .team-card { border:1px solid #3b304e; }
+#main-content .team-tab { color:#aaa3b8; border-color:var(--line); }
+#main-content .team-tab.is-active { color:#d8caff; border-color:#8b6bd1; background:#1b1428; }
+#main-content .chapter h3 { color:#aaa3b8; }
+#main-content .chapter-mark { color:#6d5a8a; }
+#main-content .faq-item button > svg { color:var(--accent-soft); }
+#main-content .contact-section { background:#07070c; color:#f5f3ff; border-top:1px solid #30263f; }
+#main-content .contact-section .section-label, #main-content .contact-content .eyebrow { color:#aaa0bb; }
+#main-content .contact-link { border-color:#514267; }
+#main-content .contact-link:hover, #main-content .contact-methods a:hover { color:var(--accent-soft); }
+#main-content .contact-methods { color:#c7bfd5; }
+#main-content .footer-bottom { border-color:#ffffff20; }
+#main-content .footer-bottom .wordmark { color:white; }
+#main-content .footer-bottom > span { color:#827991; }
+#main-content .social-links { color:#d8d0e5; }
+#main-content .section-label { color:#aaa0bb; }
+#main-content .portfolio { color:#f5f3ff; }
+#main-content .portfolio h2 { color:#f5f3ff; }
+#main-content .image-category h3 { color:#e9e2f5; }
+#main-content a:focus-visible, #main-content button:focus-visible { outline:2px solid var(--accent-soft); outline-offset:4px; }
+@media (max-width: 760px) {
+  #main-content .site-header { background:rgba(9,9,15,.96); }
+  #main-content .site-nav { background:#100e18; border:1px solid #30263f; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main-content *, #main-content *::before, #main-content *::after { scroll-behavior:auto !important; animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
+}
