@@ -87,9 +87,9 @@ const projectPreviewImages = [
 ];
 
 const skills = [
-  { index: "01", name: "Data Analysis", description: "Turning visual and campaign information into clear patterns, summaries, and decisions.", tools: "Research · Reporting · Visual thinking" },
-  { index: "02", name: "Full-Stack Development", description: "Building a growing foundation in software, interfaces, and practical web experiences.", tools: "HTML · CSS · JavaScript · Next.js" },
-  { index: "03", name: "AI, Cloud & Tools", description: "Exploring modern creative and technical tools to make production faster and more expressive.", tools: "AI tools · Git · Vercel · APIs" },
+  { index: "01", name: "Graphic Design & Visual Storytelling", description: "Creating campaign artwork, product promotions, layouts, and visual content that communicate clearly.", tools: "Photoshop · Illustrator · Canva · Typography" },
+  { index: "02", name: "Software Development", description: "Building practical web and mobile experiences while growing across frontend and backend engineering.", tools: "Java · Spring Boot · Flutter · JavaScript · Next.js · MySQL" },
+  { index: "03", name: "AI & Creative Technology", description: "Exploring AI-assisted workflows, automation, and emerging tools that connect creativity with technology.", tools: "AI tools · APIs · Git · Vercel · After Effects" },
 ];
 
 const education = [
@@ -100,9 +100,9 @@ const education = [
   { years: "2015 — 2017", name: "Chrach Primary School", detail: "Primary school" },
 ];
 
-const ticker = ["GRAPHIC DESIGN", "VIDEO", "PHOTOGRAPHY", "3D", "SOCIAL CONTENT", "GRAPHIC DESIGN", "VIDEO", "PHOTOGRAPHY", "3D", "SOCIAL CONTENT"];
+const ticker = ["DESIGN", "DEVELOPMENT", "AI EXPLORATION", "VIDEO", "PHOTOGRAPHY", "MOTION", "DESIGN", "DEVELOPMENT", "AI EXPLORATION", "VIDEO"];
 
-const techStack = ["Photoshop", "Illustrator", "Canva", "Premiere", "Photography", "HTML", "CSS", "JavaScript", "Next.js", "Git", "AI tools", "Social media"];
+const techStack = ["Photoshop", "Illustrator", "After Effects", "CapCut", "Figma", "Java", "Spring Boot", "Flutter", "MySQL", "Next.js", "Git", "AI tools"];
 const achievements = [
   { index: "01", date: "2026", title: "Built the SV21 identity platform", detail: "A personal portfolio system bringing design, technology, and editorial storytelling into one place." },
   { index: "02", date: "2025", title: "Created campaign systems for U-Well Cambodia", detail: "Produced graphic design, video content, and social media work for an active company page." },
@@ -238,12 +238,13 @@ export default function Home() {
           <a href="#home" onClick={closeMenu}>Home</a>
           <a href="#about" onClick={closeMenu}>About</a>
           <a href="#work" onClick={closeMenu}>Work</a>
+          <a href="#portfolio" onClick={closeMenu}>Gallery</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href="#skills" onClick={closeMenu}>Skills</a>
           <a href="#achievements" onClick={closeMenu}>Achievements</a>
           <a href="#contact" onClick={closeMenu}>Contact</a>
         </nav>
-        <a className="availability" href="mailto:searvantha@gmail.com"><span /> Graphic designer <ArrowUpRight size={14} /></a>
+        <a className="availability" href="mailto:searvantha@gmail.com"><span /> Designer · Developer · AI Explorer <ArrowUpRight size={14} /></a>
         <button className="theme-toggle" onClick={() => setDarkMode(!darkMode)} aria-label={darkMode ? "Switch to light mode" : "Switch to dark mode"}>
           {darkMode ? <Sun size={16} /> : <Moon size={16} />}
         </button>
@@ -254,10 +255,10 @@ export default function Home() {
 
       <section className="hero page-shell" id="home">
         <div className="hero-copy">
-          <p className="eyebrow">SEAR VANTHA <span>—</span> GRAPHIC DESIGNER · IT STUDENT</p>
+          <p className="eyebrow">SEAR VANTHA <span>—</span> DESIGNER · DEVELOPER · AI EXPLORER</p>
           <h1>SEAR<br /><span>VANTHA</span><i>.</i></h1>
           <div className="hero-bottom">
-            <p>Graphic designer and IT student with experience in campaign design, video, photography, and social media content.</p>
+            <p>I bring visual ideas and technology together through design, digital experiences, and continuous experimentation.</p>
             <a className="round-link" href="#work" aria-label="Scroll to selected work"><ArrowDownRight size={22} /></a>
           </div>
         </div>
@@ -310,7 +311,7 @@ export default function Home() {
         <div className="section-label"><span>00</span><span>ABOUT</span></div>
         <div className="about-copy">
           <h2>Visual ideas,<br />made <span>real.</span></h2>
-          <div className="about-details"><p>I&apos;m Sear Vantha, a graphic designer and Information Technology student from Cambodia. I enjoy creating visual content, learning new tools, and bringing ideas to life through design, photography, and video.</p><blockquote>“Curious by nature. Creative by practice.”</blockquote><a className="underlined-link" href="#experience">My experience <ArrowRight size={16} /></a></div>
+          <div className="about-details"><p>I&apos;m a designer and IT student based in Cambodia, interested in the space between visual communication and software. I create campaign graphics, video, and digital experiences while building my skills in software development and AI.</p><blockquote>“Curious by nature. Creative by practice.”</blockquote><a className="underlined-link" href="#experience">My experience <ArrowRight size={16} /></a></div>
         </div>
       </section>
 
