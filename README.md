@@ -1,41 +1,50 @@
 # SV21 — Sear Vantha Portfolio
 
-A responsive, dark premium personal portfolio built with Next.js 14, TypeScript, Tailwind CSS, Framer Motion and Lucide icons.
+A responsive personal portfolio for Sear Vantha, built with **Next.js 14**, **React 18**, **TypeScript**, **Tailwind CSS**, and **Lucide icons**.
+
+The portfolio presents graphic design, software development, and AI/creative technology work in a premium dark interface with purple accents. It includes selected projects, a visual gallery, experience, education, skills, milestones, FAQs, and contact links.
 
 ## Run locally
 
-1. Install Node.js (LTS).
-2. Extract this project.
-3. Open the project folder in VS Code.
-4. Open the terminal and run:
+Requirements: Node.js 18.17+ (Node.js 20 LTS recommended).
 
 ```bash
 npm install
 npm run dev
 ```
 
-5. Visit http://localhost:3000
+Open [http://localhost:3000](http://localhost:3000).
 
-## Customize before publishing
+## Production build
 
-Search in `app/page.tsx` and update:
+```bash
+npm run build
+npm start
+```
 
-- Project names, descriptions, categories and tags.
-- About section biography.
-- GitHub and LinkedIn profile URLs.
-- Contact email (`hello@searvantha.com` is a placeholder).
-- Project links.
+## Customize
 
-Replace the CSS project artwork with your real project screenshots when ready.
+Most portfolio content is maintained in `app/page.tsx`:
 
-## Deploy
+- Update the biography, work history, education, and achievements.
+- Edit the `projects`, `skills`, and `techStack` arrays.
+- Update email, phone, Telegram, and social links in the contact section.
+- Replace or add artwork in `public/img/` and update `imageCategories`.
+- Review all personal details and dates before publishing.
 
-Push the project to GitHub and import the repository into Vercel. The default Next.js build settings should be detected automatically.
+## Design system
 
-## Design tokens
+- `app/globals.css`: base layout and responsive styles.
+- `app/sv21-theme.css`: premium dark theme and purple accent styling.
+- The dark theme is enabled by default; the header theme control switches to the light presentation.
 
-The core colors, typography, spacing, borders and responsive styles are defined in `app/globals.css`. Tailwind color aliases are in `tailwind.config.ts`.
+## Deploy with Vercel
+
+1. Push this project to a GitHub repository.
+2. Sign in to [Vercel](https://vercel.com/) and import the repository.
+3. Keep the detected Next.js settings and deploy.
+4. Add your production domain in Vercel and update `metadataBase` in `app/layout.tsx`.
 
 ## Notes
 
-This is a front-end starter implementation. It does not include a CMS, database, contact form backend, analytics, or a custom domain.
+This is a front-end portfolio. The contact links open email, phone, or Telegram; there is no database-backed contact form or CMS.
