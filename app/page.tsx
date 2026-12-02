@@ -204,7 +204,7 @@ const imageCategories = {
 
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [darkMode, setDarkMode] = useState(false);
+  const [darkMode, setDarkMode] = useState(true);
   const [openFaq, setOpenFaq] = useState(0);
   const [activeTeam, setActiveTeam] = useState(0);
 
