@@ -7,16 +7,16 @@
 html[data-motion] [data-rise]:not([data-in]) { opacity:0; }
 html[data-motion] [data-rise][data-in] { animation:rise var(--rise-time) var(--rise-delay,0s) var(--rise-ease) backwards; }
 
-/* Clicks: FAQ answers, team card, mobile menu. */
+/* Clicks: FAQ answers, full-size posters, mobile menu. */
 .rise-now, .site-nav.is-open { --rise-from:14px; animation:rise calc(var(--rise-time)*.6) var(--rise-ease) backwards; }
 
 /* Hover: the same upward movement, smaller. */
-a, button, .project-row, .achievement-row, .portfolio-image, .spotlight-visual img, .project-image img, .tech-node, svg {
+a, button, .poster img, .tech-node, svg {
   transition:transform var(--hover-time) var(--rise-ease), color var(--hover-time), background-color var(--hover-time), border-color var(--hover-time), filter var(--hover-time), box-shadow var(--hover-time);
 }
 @media (hover:hover) {
-  .portfolio-image:hover, .spotlight-visual img:hover, .project-row:hover .project-image img, .tech-node:hover, .round-link:hover, .theme-toggle:hover { transform:translateY(-4px); }
-  a:hover > svg, .achievement-row:hover > svg { transform:translateY(-3px); }
+  .poster:hover img, .tech-node:hover, .button:hover, .icon-button:hover { transform:translateY(-4px); }
+  a:hover > svg { transform:translateY(-3px); }
 }
 
 /* The ticker is a moving strip by design: slow, constant, no jump at the loop. */

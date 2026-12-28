@@ -2,7 +2,7 @@
 
 A responsive personal portfolio for Sear Vantha, built with **Next.js 14**, **React 18**, **TypeScript**, **Tailwind CSS**, and **Lucide icons**.
 
-The portfolio presents graphic design, software development, and AI/creative technology work in a premium dark interface with code-green accents. It includes selected projects, a visual gallery, experience, education, skills, milestones, FAQs, and contact links.
+The portfolio is a bold poster gallery on a dark interface with code-green accents. It has seven sections: banner, work (all posters, with filters and a full-size view), about, skills, experience and education, FAQ, and contact.
 
 ## Run locally
 
@@ -24,17 +24,17 @@ npm start
 
 ## Customize
 
-Most portfolio content is maintained in `app/page.tsx`:
+Text and lists are in `app/content.ts`; the layout is in `app/page.tsx`:
 
-- Update the biography, work history, education, and achievements.
-- Edit the `projects`, `skills`, and `techStack` arrays.
-- Update email, phone, Telegram, and social links in the contact section.
-- Replace or add artwork in `public/img/` and update `imageCategories`.
+- Edit `facts`, `skills`, `experience`, `education` and `faqs` in `app/content.ts`.
+- Edit the headline, biography, email, phone, and Telegram link in `app/page.tsx`.
+- To add a poster, put a WebP file in `public/img/posters/` with its group's prefix (for example `p01_` for Lay's), then add its name, width and height to `app/poster-sizes.ts`. Groups and filters are in `posterGroups` in `app/content.ts`.
 - Review all personal details and dates before publishing.
 
 ## Design system
 
-- `app/globals.css`: base layout and responsive styles.
+- `app/globals.css`: layout and responsive styles.
+- `app/poster-wall.tsx`: the poster rows, filters and full-size view.
 - `app/sv21-theme.css`: every color, as named tokens for dark and light mode. Change the green here.
 - `app/motion.css`: the one "smooth rise" animation. Speed, distance and easing are at the top. The tools circle's spin speed is `--spin-time`.
 - `app/use-rise-on-scroll.ts`: plays the rise when scrolling down or up. Add `data-rise` to any element to animate it.
