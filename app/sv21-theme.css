@@ -17,10 +17,4 @@
 .hero, .work, .contact {
   --ink:#eefaf2; --muted:#a8bdb0; --line:#2b4136; --accent:#4ade80; --accent-dim:#4ade8024; --on-accent:#04140a;
 }
-/* Skill panels: five greens, the same in both modes. */
-.skill:nth-child(1) { --panel:#4ade80; --panel-ink:#04140a; }
-.skill:nth-child(2) { --panel:#0c4a2a; --panel-ink:#eefaf2; }
-.skill:nth-child(3) { --panel:#d5f7e1; --panel-ink:#04140a; }
-.skill:nth-child(4) { --panel:#127040; --panel-ink:#ffffff; }
-.skill:nth-child(5) { --panel:#0b130e; --panel-ink:#4ade80; }
 a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
