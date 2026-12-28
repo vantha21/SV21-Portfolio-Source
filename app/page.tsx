@@ -210,22 +210,23 @@ export default function Home() {
         </button>
       </header>
 
-      <section className="hero page-shell" id="home">
-        <div className="hero-copy">
-          <p className="eyebrow" data-rise>SEAR VANTHA <span>—</span> DESIGNER · DEVELOPER · AI EXPLORER</p>
-          <h1 data-rise>SEAR<br /><span>VANTHA</span><i>.</i></h1>
-          <div className="hero-bottom" data-rise>
-            <p>I bring visual ideas and technology together through design, digital experiences, and continuous experimentation.</p>
-            <a className="round-link" href="#work" aria-label="Scroll to selected work"><ArrowDownRight size={22} /></a>
+      <section className="hero" id="home">
+        <picture className="hero-photo">
+          <source media="(max-width: 640px)" srcSet="/img/banner-mobile.webp" />
+          <img src="/img/banner.webp" alt="Sear Vantha holding a camera in front of Angkor Wat" fetchPriority="high" />
+        </picture>
+        <div className="hero-inner page-shell">
+          <div className="hero-copy">
+            <p className="eyebrow" data-rise>SEAR VANTHA <span>—</span> DESIGNER · DEVELOPER · AI EXPLORER</p>
+            <h1 data-rise>SEAR<br /><span>VANTHA</span><i>.</i></h1>
+            <div className="hero-bottom" data-rise>
+              <p>I bring visual ideas and technology together through design, digital experiences, and continuous experimentation.</p>
+              <a className="round-link" href="#work" aria-label="Scroll to selected work"><ArrowDownRight size={22} /></a>
+            </div>
           </div>
-        </div>
 
-        <aside className="identity-panel" data-rise aria-label="Introduction">
-          <div className="identity-top"><span>SV21 / CREATIVE TECHNOLOGIST</span><span>PORTFOLIO · 2026</span></div>
-          <div className="identity-art"><div className="identity-ring ring-one" /><div className="identity-ring ring-two" /><div className="identity-orbit"><span>SV</span></div><span className="art-coordinate">CAMBODIA<br />DESIGN & TECHNOLOGY</span><span className="art-index">FIG. 01</span></div>
-          <div className="identity-bottom"><span>THINK<br />MAKE<br />IMPACT.</span><span className="identity-mark">SV<span>21</span></span></div>
-        </aside>
-        <div className="hero-index" data-rise><span>01</span><span className="index-rule" /><span>SCROLL TO EXPLORE</span></div>
+          <div className="hero-index" data-rise><span>01</span><span className="index-rule" /><span>SCROLL TO EXPLORE</span></div>
+        </div>
       </section>
 
                 {/* New Portfolio Section */}

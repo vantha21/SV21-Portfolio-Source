@@ -14,7 +14,7 @@
   --deep:#0b130e; --deep-2:#101c15; --deep-3:#182a1f;
 }
 /* Always-dark bands: same light text and bright green in both modes. */
-.portfolio, .spotlight, .immersion-section, .contact-section {
+.hero, .portfolio, .spotlight, .immersion-section, .contact-section {
   --ink:#eefaf2; --muted:#a8bdb0; --line:#2b4136; --accent:#4ade80; --accent-dim:#4ade8024; --on-accent:#04140a;
 }
 .hero h1 span { -webkit-text-stroke-color:var(--ink); }
