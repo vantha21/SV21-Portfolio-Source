@@ -74,12 +74,24 @@ export default function Home() {
         <div className="skills-inner shell">
           <div>
             <h2 data-rise>Creative mind.<br /><span>Practical skills.</span></h2>
-            {skills.map((skill) => <article className="skill" data-rise key={skill.name}><h3>{skill.name}</h3><p>{skill.description}</p><p className="skill-tools">{skill.tools}</p></article>)}
+            <p className="lead" data-rise>Design, content creation, and technology come together in my day-to-day creative work.</p>
           </div>
           <div className="tech-orbit" data-rise aria-label="Technology and creative tools">
             {orbitRings.map((ring) => <div className={`orbit-ring ${ring.className}`} key={ring.className}>{ring.tools.map((tool, index) => <span className="tech-node" style={orbitPosition(index, ring.tools.length, ring.radius)} key={tool}>{tool}</span>)}</div>)}
             <div className="orbit-core">SV<span>21</span></div>
           </div>
+        </div>
+        <div className="skill-groups shell">
+          {skills.map((skill) => (
+            <article className="skill" data-rise key={skill.name}>
+              <div>
+                <h3>{skill.name}</h3>
+                {skill.note && <p className="skill-note">{skill.note}</p>}
+                <p>{skill.description}</p>
+              </div>
+              <ul>{skill.items.map((item) => <li key={item}>{item}</li>)}</ul>
+            </article>
+          ))}
         </div>
       </section>
 
