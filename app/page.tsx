@@ -78,7 +78,7 @@ export default function Home() {
           </div>
           <div className="tech-orbit" data-rise aria-label="Technology and creative tools">
             {orbitRings.map((ring) => <div className={`orbit-ring ${ring.className}`} key={ring.className}>{ring.tools.map((tool, index) => <span className="tech-node" style={orbitPosition(index, ring.tools.length, ring.radius)} key={tool}>{tool}</span>)}</div>)}
-            <div className="orbit-core">SV<span>21</span></div>
+            <img className="orbit-core" src="/img/portrait.webp" width={480} height={480} alt="Portrait of Sear Vantha" loading="lazy" />
           </div>
         </div>
         <div className="skill-stack">
