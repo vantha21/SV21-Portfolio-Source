@@ -59,6 +59,13 @@ const projectPreviewImages = [
   "/img/p10_western-restaurant_01.png",
 ];
 
+// The first poster is shown large, the next two are stacked beside it.
+const spotlightPosters = [
+  { src: "/img/p01_snack-lays_01.png", alt: "Lay's Honey Barbecue poster" },
+  { src: "/img/p01_snack-lays_03.png", alt: "Lay's Sour Cream and Onion poster" },
+  { src: "/img/p01_snack-lays_04.png", alt: "Lay's spicy flavor poster" },
+];
+
 const skills = [
   { index: "01", name: "Graphic Design & Visual Storytelling", description: "Creating campaign artwork, product promotions, layouts, and visual content that communicate clearly.", tools: "Photoshop · Illustrator · Canva · Typography" },
   { index: "02", name: "Software Development", description: "Building practical web and mobile experiences while growing across frontend and backend engineering.", tools: "Java · Spring Boot · Flutter · JavaScript · Next.js · MySQL" },
@@ -288,7 +295,7 @@ export default function Home() {
       <section className="spotlight" id="work">
         <div className="spotlight-inner page-shell">
           <div className="spotlight-copy"><p className="eyebrow" data-rise>SELECTED WORK <span>·</span> GRAPHIC DESIGN</p><h2 data-rise>Campaigns<br /><span>in focus.</span></h2><p className="spotlight-description" data-rise>Poster campaigns, product promotions, and social content created across food, beverage, retail, and cultural work.</p><a className="light-link" data-rise href="#projects">Browse portfolio work <ArrowUpRight size={17} /></a><div className="stack-note" data-rise><span>CREATIVE PRACTICE</span><p>Design <i>·</i> Camera <i>·</i> Content</p></div></div>
-          <div className="spotlight-visual" data-rise><img className="spotlight-backdrop" src={projectPreviewImages[0]} alt="" aria-hidden="true" /><img className="spotlight-poster" src={projectPreviewImages[0]} alt="Snack poster series" /><div className="visual-caption"><span>SV21 / 001</span><span>SNACK POSTER SERIES</span></div></div>
+          <div className="spotlight-visual">{spotlightPosters.map((poster) => <img data-rise src={poster.src} alt={poster.alt} key={poster.src} />)}<div className="visual-caption" data-rise><span>SV21 / 001</span><span>SNACK POSTER SERIES</span></div></div>
         </div>
       </section>
 
