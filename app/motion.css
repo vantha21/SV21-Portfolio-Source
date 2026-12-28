@@ -23,6 +23,16 @@ a, button, .project-row, .achievement-row, .portfolio-image, .project-image img,
 .ticker-track { animation:ticker-scroll 76s linear infinite; }
 @keyframes ticker-scroll { to { transform:translateX(-50%); } }
 
+/* The tools circle spins: outer ring one way, inner ring the other. Each label turns
+   back by the same amount, so it stays upright. Pauses while the mouse is over it. */
+.tech-orbit { --spin-time:48s; }
+.orbit-outer, .tech-orbit::before { animation:spin var(--spin-time) linear infinite; }
+.orbit-inner, .tech-orbit::after { animation:spin var(--spin-time) linear infinite reverse; }
+.orbit-outer .tech-node { animation:spin var(--spin-time) linear infinite reverse; }
+.orbit-inner .tech-node { animation:spin var(--spin-time) linear infinite; }
+.tech-orbit:hover *, .tech-orbit:hover::before, .tech-orbit:hover::after { animation-play-state:paused; }
+@keyframes spin { from { rotate:0deg; } to { rotate:360deg; } }
+
 @media (prefers-reduced-motion:reduce) {
   html { scroll-behavior:auto; }
   *, *::before, *::after { animation:none !important; transition:none !important; }

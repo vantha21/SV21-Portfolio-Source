@@ -36,7 +36,7 @@ Most portfolio content is maintained in `app/page.tsx`:
 
 - `app/globals.css`: base layout and responsive styles.
 - `app/sv21-theme.css`: every color, as named tokens for dark and light mode. Change the green here.
-- `app/motion.css`: the one "smooth rise" animation. Speed, distance and easing are at the top.
+- `app/motion.css`: the one "smooth rise" animation. Speed, distance and easing are at the top. The tools circle's spin speed is `--spin-time`.
 - `app/use-rise-on-scroll.ts`: plays the rise when scrolling down or up. Add `data-rise` to any element to animate it.
 - The dark theme is enabled by default; the header theme control switches to the light presentation.
 

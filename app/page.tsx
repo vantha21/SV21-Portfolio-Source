@@ -76,6 +76,17 @@ const education = [
 const ticker = ["DESIGN", "DEVELOPMENT", "AI EXPLORATION", "VIDEO", "PHOTOGRAPHY", "MOTION"];
 
 const techStack = ["Photoshop", "Illustrator", "After Effects", "CapCut", "Figma", "Java", "Spring Boot", "Flutter", "MySQL", "Next.js", "Git", "AI tools"];
+
+// The tools circle: 8 on the outer ring, the rest on the inner one, evenly spaced.
+// Radius is a percentage of the circle's width. The spin itself is in motion.css.
+const orbitRings = [
+  { className: "orbit-outer", radius: 47, tools: techStack.slice(0, 8) },
+  { className: "orbit-inner", radius: 28, tools: techStack.slice(8) },
+];
+function orbitPosition(index: number, count: number, radius: number) {
+  const angle = (index / count) * 2 * Math.PI - Math.PI / 2;
+  return { left: `${(50 + Math.cos(angle) * radius).toFixed(2)}%`, top: `${(50 + Math.sin(angle) * radius).toFixed(2)}%` };
+}
 const achievements = [
   { index: "01", date: "2026", title: "Built the SV21 identity platform", detail: "A personal portfolio system bringing design, technology, and editorial storytelling into one place." },
   { index: "02", date: "2025", title: "Created campaign systems for U-Well Cambodia", detail: "Produced graphic design, video content, and social media work for an active company page." },
@@ -318,7 +329,7 @@ export default function Home() {
 
       <section className="stack-section page-shell" id="stack">
         <div className="stack-heading"><div className="section-label" data-rise><span>09</span><span>STACK ORBIT</span></div><h2 data-rise>Tools in <span>motion.</span></h2><p data-rise>Scroll through the stack - a living view of the tools behind the work.</p></div>
-        <div className="tech-orbit" data-rise aria-label="Technology and creative tools">{techStack.map((tool, index) => <span className={`tech-node node-${index + 1}`} key={tool}>{tool}</span>)}<div className="orbit-core">SV<span>21</span></div></div>
+        <div className="tech-orbit" data-rise aria-label="Technology and creative tools">{orbitRings.map((ring) => <div className={`orbit-ring ${ring.className}`} key={ring.className}>{ring.tools.map((tool, index) => <span className="tech-node" style={orbitPosition(index, ring.tools.length, ring.radius)} key={tool}>{tool}</span>)}</div>)}<div className="orbit-core">SV<span>21</span></div></div>
       </section>
 
       <section className="achievements-section page-shell" id="achievements">
