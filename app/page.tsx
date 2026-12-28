@@ -81,15 +81,14 @@ export default function Home() {
             <div className="orbit-core">SV<span>21</span></div>
           </div>
         </div>
-        <div className="skill-groups shell">
+        <div className="skill-stack">
           {skills.map((skill) => (
-            <article className="skill" data-rise key={skill.name}>
-              <div>
-                <h3>{skill.name}</h3>
-                {skill.note && <p className="skill-note">{skill.note}</p>}
-                <p>{skill.description}</p>
+            <article className="skill" key={skill.name}>
+              <div className="skill-inner shell">
+                <header><h3>{skill.name}</h3>{skill.note && <p>{skill.note}</p>}</header>
+                <div className="skill-about" data-rise><p>{skill.description}</p><span className="skill-glyph" aria-hidden="true">{skill.glyph}</span></div>
+                <ul data-rise>{skill.items.map((item) => <li key={item}>{item}</li>)}</ul>
               </div>
-              <ul>{skill.items.map((item) => <li key={item}>{item}</li>)}</ul>
             </article>
           ))}
         </div>

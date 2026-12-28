@@ -42,30 +42,30 @@ export const facts = [
   { label: "Interests", value: "Research, Pinterest, football, creative work, movies" },
 ];
 
-/** `note` is optional: a short green label beside the group name. */
-export const skills: { name: string; note?: string; description: string; items: string[] }[] = [
+/** `glyph` is the big outlined character on the panel. `note` is an optional short label beside the name. */
+export const skills: { name: string; glyph: string; note?: string; description: string; items: string[] }[] = [
   {
-    name: "Graphic Design & Creative Skills", note: "Strong area",
+    name: "Graphic Design & Creative Skills", glyph: "Aa", note: "Strong area",
     description: "Creating campaign artwork, product promotions, layouts, and visual content that communicate clearly.",
     items: ["Adobe Photoshop", "Adobe Illustrator", "Adobe After Effects", "Canva", "Figma UI/UX Design", "Poster & Banner Design", "Branding & Logo Design", "Product Mockup Design", "Photo Editing & Retouching", "Social Media Design", "Typography"],
   },
   {
-    name: "Programming & Software Development", note: "Technical skills",
+    name: "Programming & Software Development", glyph: "{ }", note: "Technical skills",
     description: "Building practical web and mobile experiences while growing across frontend and backend engineering.",
     items: ["Java", "Java Spring Boot", "Python", "Flask", "Flutter", "Dart", "HTML, CSS, JavaScript", "Next.js", "SQLite & MySQL", "Git & GitHub", "Vercel"],
   },
   {
-    name: "AI & Technology",
+    name: "AI & Technology", glyph: "AI",
     description: "Exploring AI-assisted workflows, automation, and emerging tools that connect creativity with technology.",
     items: ["AI Tool Integration", "Prompt Engineering", "AI Image Generation", "AI Video Generation", "Expert Systems", "Forward Chaining", "Gemini API Integration", "AI Application Development", "Python AI Projects"],
   },
   {
-    name: "Digital Media & Marketing",
+    name: "Digital Media & Marketing", glyph: "@",
     description: "Shooting, editing, and publishing content, and managing company pages.",
     items: ["Video Editing (CapCut, After Effects)", "Photography", "Facebook Page Management", "TikTok Content Creation", "Social Media Marketing", "Advertising Design", "Promotional Content Creation"],
   },
   {
-    name: "Professional & Business Skills",
+    name: "Professional & Business Skills", glyph: "&",
     description: "Planning the work, solving problems, and building together with a team.",
     items: ["Creative Problem Solving", "UI/UX Planning", "Project Management", "Team Collaboration", "Technical Research", "Product Development"],
   },
