@@ -2,7 +2,7 @@
 
 A responsive personal portfolio for Sear Vantha, built with **Next.js 14**, **React 18**, **TypeScript**, **Tailwind CSS**, and **Lucide icons**.
 
-The portfolio presents graphic design, software development, and AI/creative technology work in a premium dark interface with purple accents. It includes selected projects, a visual gallery, experience, education, skills, milestones, FAQs, and contact links.
+The portfolio presents graphic design, software development, and AI/creative technology work in a premium dark interface with code-green accents. It includes selected projects, a visual gallery, experience, education, skills, milestones, FAQs, and contact links.
 
 ## Run locally
 
@@ -35,7 +35,9 @@ Most portfolio content is maintained in `app/page.tsx`:
 ## Design system
 
 - `app/globals.css`: base layout and responsive styles.
-- `app/sv21-theme.css`: premium dark theme and purple accent styling.
+- `app/sv21-theme.css`: every color, as named tokens for dark and light mode. Change the green here.
+- `app/motion.css`: the one "smooth rise" animation. Speed, distance and easing are at the top.
+- `app/use-rise-on-scroll.ts`: plays the rise when scrolling down or up. Add `data-rise` to any element to animate it.
 - The dark theme is enabled by default; the header theme control switches to the light presentation.
 
 ## Deploy with Vercel
