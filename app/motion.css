@@ -1,0 +1,30 @@
+/* SV21 motion: one style, "smooth rise", used everywhere. */
+:root { --rise-time:.8s; --rise-distance:32px; --rise-ease:cubic-bezier(.22,1,.36,1); --hover-time:.3s; }
+
+@keyframes rise { from { opacity:0; translate:0 var(--rise-from,var(--rise-distance)); } to { opacity:1; translate:0 0; } }
+
+/* Scroll: use-rise-on-scroll.ts sets data-in when an element enters the screen. */
+html[data-motion] [data-rise]:not([data-in]) { opacity:0; }
+html[data-motion] [data-rise][data-in] { animation:rise var(--rise-time) var(--rise-delay,0s) var(--rise-ease) backwards; }
+
+/* Clicks: FAQ answers, team card, mobile menu. */
+.rise-now, .site-nav.is-open { --rise-from:14px; animation:rise calc(var(--rise-time)*.6) var(--rise-ease) backwards; }
+
+/* Hover: the same upward movement, smaller. */
+a, button, .project-row, .achievement-row, .portfolio-image, .project-image img, .tech-node, svg {
+  transition:transform var(--hover-time) var(--rise-ease), color var(--hover-time), background-color var(--hover-time), border-color var(--hover-time), filter var(--hover-time), box-shadow var(--hover-time);
+}
+@media (hover:hover) {
+  .portfolio-image:hover, .project-row:hover .project-image img, .tech-node:hover, .round-link:hover, .theme-toggle:hover { transform:translateY(-4px); }
+  a:hover > svg, .achievement-row:hover > svg { transform:translateY(-3px); }
+}
+
+/* The ticker is a moving strip by design: slow, constant, no jump at the loop. */
+.ticker-track { animation:ticker-scroll 76s linear infinite; }
+@keyframes ticker-scroll { to { transform:translateX(-50%); } }
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+@media print { html[data-motion] [data-rise] { opacity:1 !important; animation:none !important; } }

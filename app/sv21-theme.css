@@ -1,0 +1,22 @@
+/* SV21 color system: one purple, two modes. Change colors here only. */
+:root {
+  color-scheme:light;
+  --paper:#f7f5fb; --surface:#ece7f5; --ink:#1b1428; --muted:#635a73; --line:#d9d2e6;
+  --accent:#6a3fc9; --accent-dim:#6a3fc922; --on-accent:#ffffff; --ok:#1f704b;
+  --orb:linear-gradient(145deg,#9a78f0,#5f35b5 72%); --shadow:#2a174f2e;
+  --deep:#1a1329; --deep-2:#231a36; --deep-3:#2e2345;
+}
+:root:has(#main-content.dark-mode) {
+  color-scheme:dark;
+  --paper:#09090f; --surface:#171222; --ink:#f5f3ff; --muted:#aaa3b8; --line:#2f2840;
+  --accent:#c4b5fd; --accent-dim:#a78bfa24; --on-accent:#100d18; --ok:#9cdbb7;
+  --orb:linear-gradient(145deg,#a98cf8,#6a40b8 72%); --shadow:#00000070;
+  --deep:#120e1c; --deep-2:#1a1428; --deep-3:#241c36;
+}
+/* Always-dark bands: same light text and soft purple in both modes. */
+.portfolio, .spotlight, .immersion-section, .contact-section {
+  --ink:#f5f3ff; --muted:#b8aecb; --line:#41355a; --accent:#c4b5fd; --accent-dim:#a78bfa24; --on-accent:#100d18;
+}
+.hero h1 span { -webkit-text-stroke-color:var(--ink); }
+.team-tab.is-active { background:var(--surface); }
+a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
