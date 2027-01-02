@@ -130,7 +130,7 @@ export default function Home() {
             <a href="https://t.me/Thetha67" target="_blank" rel="noreferrer"><Send size={18} /> Thetha67 on Telegram</a>
             <span><Facebook size={18} /> Sear Vantha</span>
           </div>
-          <div className="footer-bottom"><a className="wordmark" href="#home">SV21</a><span>Sear Vantha, 2026</span></div>
+          <div className="footer-bottom"><a className="wordmark" href="#home">SV21</a><span>Sear Vantha, 2027</span></div>
         </div>
       </footer>
     </main>
